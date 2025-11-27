@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "759385097688",
+    "project_id": "daily-health-tracker-mt",
+    "storage_bucket": "daily-health-tracker-mt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759385097688:android:a2cb57657923565b4edead",
+        "android_client_info": {
+          "package_name": "com.example.daily_health_tracker_mt"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "759385097688-drgeetd3o1m04c88e7e17i199efn0a1k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.daily_health_tracker_mt",
+            "certificate_hash": "504298ee8be33dd23d98e00941514028af019041"
+          }
+        },
+        {
+          "client_id": "759385097688-sb3ls5pdlkgdpb7rjal78l1gkqh6rner.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKk9WJxQlXEUp6VJtXzaSVGvSGQ3nL1Mk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "759385097688-sb3ls5pdlkgdpb7rjal78l1gkqh6rner.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

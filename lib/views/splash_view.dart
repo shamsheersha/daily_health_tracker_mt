@@ -33,7 +33,7 @@ class SplashView extends GetView<SplashController> {
                   padding: const EdgeInsets.all(24),
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.white
+                    color: Colors.white,
                   ),
                   child: Icon(
                     Icons.favorite,
@@ -45,7 +45,7 @@ class SplashView extends GetView<SplashController> {
               const SizedBox(height: 32),
               TweenAnimationBuilder(
                 tween: Tween<double>(begin: 0, end: 1),
-                duration: const Duration(microseconds: 1000),
+                duration: const Duration(milliseconds: 1000),
                 curve: Curves.easeOut,
                 builder: (context, double value, child) {
                   return Opacity(
@@ -69,12 +69,11 @@ class SplashView extends GetView<SplashController> {
                   ],
                 ),
               ),
-              SizedBox(height: 8,),
-              Text('Track you fitness journey',
-              style: TextStyle(
-                color: Colors.white70,
-                fontSize: 16
-              ),)
+              SizedBox(height: 8),
+              Text(
+                'Track you fitness journey',
+                style: TextStyle(color: Theme.of(context).textTheme.bodyMedium?.color, fontSize: 16),
+              ),
             ],
           ),
         ),
